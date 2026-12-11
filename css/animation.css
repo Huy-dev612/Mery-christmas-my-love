@@ -1,0 +1,13 @@
+@keyframes starGlow {
+  from { filter: drop-shadow(0 0 3px #d9b477); transform: translateX(-50%) scale(1); }
+  to { filter: drop-shadow(0 0 12px #f2dba9); transform: translateX(-50%) scale(1.2); }
+}
+@keyframes treeFloat { 0%,100% { translate: 0 0; } 50% { translate: 0 -5px; } }
+@keyframes twinkle { from { opacity: .65; scale: .85; } to { opacity: 1; scale: 1.2; } }
+@keyframes heartbeat { 0%,100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+@keyframes musicPulse { from { transform: scale(1); } to { transform: scale(1.3) rotate(12deg); } }
+@keyframes paperReveal { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+.final-heart { animation: heartbeat 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

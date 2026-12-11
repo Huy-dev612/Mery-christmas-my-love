@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172c26">
+  <meta name="description" content="Một món quà Giáng sinh nhỏ dành riêng cho em yêu.">
+  <title>Christmas Love ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+  <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a class="logo" href="#home">Christmas <span>Love</span> ❤️</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a class="nav-link active" href="#home">Trang chủ</a>
+        <a class="nav-link" href="#gift">Món quà</a>
+        <a class="nav-link" href="#gallery">Kỷ niệm</a>
+        <a class="nav-link" href="#letter">Thư tình</a>
+        <a class="nav-link" href="#final">Lời chúc</a>
+      </nav>
+      <div class="music-controls">
+        <button class="music-button" id="musicToggle" aria-label="Bật nhạc">
+          <span class="music-icon">♫</span>
+          <span id="musicLabel">Bật nhạc</span>
+        </button>
+
+        <button class="music-button" id="musicNext" aria-label="Bài tiếp theo">
+          <span class="music-icon">⏭</span>
+          <span>Bài tiếp theo</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">✦ A SPECIAL CHRISTMAS FOR YOU ✦</p>
+        <h1>Merry Christmas <span>My Love</span></h1>
+        <div class="ornament"><i></i> ❄ <i></i></div>
+        <p class="hero-message">Chúc tình yêu Thu Phương có 1 giáng sinh an lành, vui vẻ.</p>
+        <p class="hero-description">Anh đã chuẩn bị một món quà nhỏ, mong rằng nó sẽ khiến em mỉm cười.</p>
+        <a class="btn btn-gold" href="#gift">Khám phá món quà <span>♡</span></a>
+        <p class="signature">With love, from Trí Anh</p>
+      </div>
+
+      <div class="christmas-tree" aria-label="Cây thông Noel trang trí">
+        <div class="tree-star">★</div>
+        <div class="tree-layer layer-one"></div>
+        <div class="tree-layer layer-two"></div>
+        <div class="tree-layer layer-three"></div>
+        <div class="tree-trunk"></div>
+        <span class="ornament-ball ball-one"></span>
+        <span class="ornament-ball ball-two"></span>
+        <span class="ornament-ball ball-three"></span>
+        <span class="ornament-ball ball-four"></span>
+        <span class="ornament-ball ball-five"></span>
+        <span class="ornament-ball ball-six"></span>
+      </div>
+      <a class="scroll-cue" href="#gift">Cuộn xuống để khám phá <span>↓</span></a>
+    </section>
+
+    <section class="gift-section section" id="gift">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">A LITTLE SURPRISE</p>
+          <h2>Món quà dành cho <em>em</em></h2>
+          <p>Anh có một điều bất ngờ muốn dành tặng em.</p>
+        </div>
+        <div class="gift-area reveal">
+          <p class="gift-hint" id="giftHint">Chạm vào hộp quà để mở nhé, em yêu!</p>
+          <button class="gift-box" id="giftBox" aria-label="Mở hộp quà">
+            <span class="gift-lid"></span>
+            <span class="gift-bow"></span>
+            <span class="gift-ribbon ribbon-vertical"></span>
+            <span class="gift-ribbon ribbon-horizontal"></span>
+            <span class="gift-sparkle">✦</span>
+          </button>
+          <div class="gift-message" id="giftMessage" aria-live="polite">
+            <span class="gift-heart">♡</span>
+            <h3>Dành tặng em yêu</h3>
+            <p>Món quà lớn nhất của anh không nằm trong chiếc hộp này, mà là những khoảnh khắc được ở bên em. Cảm ơn em đã làm những ngày bình thường của anh trở nên đặc biệt.</p>
+            <button class="text-button" id="giftAgain">Mở lại lời nhắn ↻</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">OUR LITTLE MEMORIES</p>
+          <h2>Những khoảnh khắc <em>đáng nhớ</em></h2>
+          <p>Mỗi bức ảnh là một kỷ niệm anh muốn giữ gìn.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-card reveal" data-image="assets/images/anh1.png" data-caption="Một khoảnh khắc đáng yêu ❤️">
+            <span class="photo-frame"><img src="assets/images/anh1.png" alt="Kỷ niệm 1"><span class="photo-fallback">📷<small>Anh và em</small></span></span>
+            <span class="photo-caption">Một khoảnh khắc đáng yêu ❤️</span>
+          </button>
+          <button class="gallery-card reveal" data-image="assets/images/anh2.png" data-caption="Ngày chúng mình bên nhau">
+            <span class="photo-frame"><img src="assets/images/anh2.png" alt="Kỷ niệm 2"><span class="photo-fallback">📷<small>Cảnh bảo ảnh đẹp</small></span></span>
+            <span class="photo-caption">Tình yêu trong giáng sinh</span>
+          </button>
+          <button class="gallery-card reveal" data-image="assets/images/anh3.png" data-caption="Những nụ cười hạnh phúc">
+            <span class="photo-frame"><img src="assets/images/anh3.png" alt="Kỷ niệm 3"><span class="photo-fallback">📷<small>Thu Phưn cùng cây thông</small></span></span>
+            <span class="photo-caption">Những nụ cười hạnh phúc</span>
+          </button>
+          <button class="gallery-card reveal" data-image="assets/images/anh4.png" data-caption="Cùng nhau tạo thêm kỷ niệm">
+            <span class="photo-frame"><img src="assets/images/anh4.png" alt="Kỷ niệm 4"><span class="photo-fallback">📷<small>Cũm là Thu Phưn cùn cây thôn</small></span></span>
+            <span class="photo-caption">Cùng nhau tạo thêm kỷ niệm</span>
+          </button>
+        </div>
+        <p class="gallery-note">Vũ Trí Anh yêu Đào Thu Phương </p>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">A LETTER FOR YOU</p>
+          <h2>Gửi đến <em>em yêu</em></h2>
+          <p>Có vài điều anh muốn nói với em trong mùa Giáng sinh này.</p>
+        </div>
+        <div class="envelope-wrap reveal">
+          <button class="envelope" id="letterOpen" aria-label="Mở lá thư">
+            <span class="envelope-back"></span>
+            <span class="envelope-paper"><span>To my love</span><b>♡</b></span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-front"></span>
+            <span class="envelope-seal">❤</span>
+          </button>
+          <p class="letter-hint" id="letterHint">Nhấn vào phong thư để đọc nhé.</p>
+        </div>
+        <article class="letter-paper" id="letterPaper" aria-live="polite">
+          <p class="letter-date">Christmas Day · 25 December</p>
+          <h3>Em yêu của anh,</h3>
+          <p id="typedLetter"></p>
+          <p class="letter-sign">Thương em,<br><span>Vũ Trí Anh ❤️</span></p>
+          <button class="text-button" id="replayLetter">Đọc lại lá thư ↻</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-section section" id="final">
+      <div class="final-content reveal">
+        <div class="final-heart">♡</div>
+        <p class="section-kicker">FOREVER AND ALWAYS</p>
+        <h2>Merry Christmas, <em>My Love!</em></h2>
+        <p class="final-message">Cảm ơn em vì đã xuất hiện trong cuộc sống của anh. Mong rằng chúng mình sẽ có thêm thật nhiều mùa Giáng sinh bên nhau, cùng tạo nên những kỷ niệm thật đẹp.</p>
+        <p class="final-signature">Anh yêu em ❤️</p>
+        <button class="btn btn-outline" id="fireworksButton">Gửi em một bầu trời pháo hoa ✨</button>
+        <p class="final-footnote">Một món quà nhỏ, với thật nhiều yêu thương.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Được tạo bởi tình yêu của anh dành riêng cho Thu Phương :3 </p>
+    <p>© <span id="currentYear"></span> Christmas Love</p>
+  </footer>
+
+  <audio audio id="backgroundMusic" preload="none"></audio>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Đóng ảnh">×</button>
+    <img id="lightboxImage" src="" alt="Ảnh kỷ niệm phóng to">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/gift.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/letter.js"></script>
+  <script src="js/fireworks.js"></script>
+</body>
+</html>

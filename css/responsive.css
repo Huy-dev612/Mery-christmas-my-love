@@ -1,0 +1,36 @@
+@media (max-width: 950px) {
+  .nav-menu { gap: 14px; }
+  .nav-link { font-size: 10px; }
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); max-width: 650px; margin: auto; }
+  .christmas-tree { left: 1%; transform: scale(.82); transform-origin: bottom left; }
+}
+@media (max-width: 700px) {
+  .navbar { min-height: 66px; }
+  .logo { font-size: 19px; }
+  .menu-toggle { display: block; order: 3; position: relative; z-index: 33; }
+  .music-button { margin-left: auto; }
+  .nav-menu { position: absolute; top: 66px; left: 0; right: 0; display: flex; flex-direction: column; gap: 0; max-height: 0; overflow: hidden; background: rgba(17,29,25,.98); transition: max-height .35s ease; }
+  .nav-menu.active { max-height: 340px; padding: 10px 0; border-bottom: 1px solid rgba(217,180,119,.2); }
+  .nav-link { width: 100%; padding: 13px; text-align: center; font-size: 12px; }
+  .section { padding: 76px 0; }
+  .hero { min-height: 100svh; }
+  .hero-content { padding: 115px 12px 150px; }
+  .hero h1 { font-size: clamp(39px,10vw,58px); }
+  .hero h1 span { font-size: clamp(54px,13vw,72px); }
+  .hero-description { max-width: 300px; }
+  .christmas-tree { left: -38px; transform: scale(.58); transform-origin: bottom left; }
+  .scroll-cue { font-size: 8px; }
+  .gallery-grid { gap: 13px; }
+  .gallery-card { padding: 7px 7px 13px; }
+  .photo-caption { font-size: 11px; padding-top: 11px; }
+  .gift-area { padding: 10px 0; }
+  .gift-message { padding: 20px 16px; }
+  .final-section { padding: 95px 0; }
+}
+@media (max-width: 380px) {
+  .logo { font-size: 17px; }
+  .music-button { padding: 8px 9px; font-size: 9px; }
+  .gallery-grid { gap: 9px; }
+  .photo-caption { font-size: 10px; }
+  .christmas-tree { left: -48px; transform: scale(.5); transform-origin: bottom left; }
+}
